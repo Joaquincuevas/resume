@@ -1,0 +1,26 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{mainstyle}[2025/01/01 CV Style]
+
+\usepackage[margin=1.8cm]{geometry}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{fontawesome5}
+
+% Section style
+\titleformat{\section}
+  {\large\bfseries}
+  {}
+  {0pt}
+  {}
+
+% Remove spacing in lists
+\setlist[itemize]{leftmargin=1.2em, topsep=2pt, itemsep=2pt}
+
+% Hyperlink colors
+\hypersetup{
+  colorlinks=true,
+  urlcolor=blue,
+  linkcolor=black
+}
